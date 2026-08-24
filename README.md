@@ -4,21 +4,22 @@
 
 I turn ambiguous workflows into products that can be used, inspected, and verified—not just feature lists or AI demos.
 
-My recent work spans a privacy-first Chrome product, an enterprise AI coding workspace, an OpenCode-based maker workbench, and a global short-drama MVP. Across them I own the product decision, interaction contract, agent-assisted execution, engineering evidence, and honest delivery boundary.
+My recent work spans a privacy-first Chrome product, an enterprise AI coding workspace, an OpenCode-based maker workbench, a global short-drama MVP, and a safety layer for browser agents. Across them I own the product decision, interaction contract, agent-assisted execution, engineering evidence, and honest delivery boundary.
 
 [![Focus Receipt CI](https://github.com/lisir202446/focus-receipt/actions/workflows/verify.yml/badge.svg)](https://github.com/lisir202446/focus-receipt/actions/workflows/verify.yml)
 [![AI Workspace CI](https://github.com/lisir202446/codex/actions/workflows/verify.yml/badge.svg)](https://github.com/lisir202446/codex/actions/workflows/verify.yml)
 [![Zingpop CI](https://github.com/lisir202446/zingpop/actions/workflows/verify.yml/badge.svg)](https://github.com/lisir202446/zingpop/actions/workflows/verify.yml)
 [![Dramalio CI](https://github.com/lisir202446/dramalio/actions/workflows/verify.yml/badge.svg)](https://github.com/lisir202446/dramalio/actions/workflows/verify.yml)
+[![Automation Core CI](https://github.com/lisir202446/ai-portal-automation/actions/workflows/verify.yml/badge.svg)](https://github.com/lisir202446/ai-portal-automation/actions/workflows/verify.yml)
 
-## Four projects, four product decisions
+## Five projects, five product decisions
 
 ### [Focus Receipt](https://github.com/lisir202446/focus-receipt) — flagship shipped product
 
 A privacy-first Chrome focus timer that captures only the tabs a user explicitly selects and turns a session into a local receipt.
 
 - **Decision:** useful focus context did not require browser-history access, host permissions, page content, or cloud storage.
-- **Delivery:** published [product page](https://focus-receipt.vercel.app/focus-receipt-chrome-extension) and [Chrome Web Store listing](https://chromewebstore.google.com/detail/focus-receipt/kjhhfacjkkdnnaaobifhmaanjfpjhdim).
+- **Delivery:** live [Chrome Web Store listing](https://chromewebstore.google.com/detail/focus-receipt/kjhhfacjkkdnnaaobifhmaanjfpjhdim), plus a production-site source and build whose Vercel deployment is currently paused.
 - **Evidence:** 46 automated tests, manifest checks, production build, permission audit, and CI.
 
 ### [Enterprise AI Coding Workspace](https://github.com/lisir202446/codex) — systems product case study
@@ -44,6 +45,14 @@ A localized short-drama discovery and viewing product with account, membership, 
 - **Decision:** validate the complete viewer journey and content-operations model before pretending a licensed catalog existed.
 - **Delivery:** responsive discovery, title/episode pages, watch flow, account and membership surfaces, i18n, and a Cloudflare worker boundary.
 - **Evidence:** 31 tests, lint, worker type-check, and a 505-page production build. The paused public deployment is disclosed in the repository.
+
+### [AI Portal Automation](https://github.com/lisir202446/ai-portal-automation) — bounded browser-agent primitive
+
+A privacy-aware workflow recorder and deterministic playback core for AI-driven browser automation.
+
+- **Decision:** an agent-generated workflow must be typed, reviewable, and secret-safe before it can control a browser.
+- **Delivery:** explicit recording sessions, password/token redaction, URL credential cleanup, human handoff, and an injected browser-adapter boundary.
+- **Evidence:** 5 behavior tests, strict TypeScript, clean-install CI, zero high-severity dependency findings, and a zero-finding secret scan.
 
 ## How I match an Agent-native product team
 
@@ -72,9 +81,9 @@ I am especially interested in AI products where the difficult work is not “add
 
 我是李刚，AI 产品经理与 Agent-native 产品实践者。我擅长把模糊需求拆成可验证的产品判断、交互契约和交付证据，并使用 AI Agent 协同完成从 0 到 1 的产品、工程、测试与上线准备。
 
-这里的四个代表项目分别体现了：隐私与产品取舍、企业 AI 平台设计、开源项目二次产品化、全球化内容产品 MVP。每个仓库都明确写出“为什么做、我做了什么、怎么验证、当前限制是什么”，方便面试官从任意入口检查我的真实能力。
+这里的五个代表项目分别体现了：隐私与产品取舍、企业 AI 平台设计、开源项目二次产品化、全球化内容产品 MVP，以及浏览器 Agent 的安全执行边界。每个仓库都明确写出“为什么做、我做了什么、怎么验证、当前限制是什么”，方便面试官从任意入口检查我的真实能力。
 
 ## Contact
 
 - GitHub: [@lisir202446](https://github.com/lisir202446)
-- Best live product: [Focus Receipt](https://focus-receipt.vercel.app/focus-receipt-chrome-extension)
+- Best live product: [Focus Receipt on the Chrome Web Store](https://chromewebstore.google.com/detail/focus-receipt/kjhhfacjkkdnnaaobifhmaanjfpjhdim)
