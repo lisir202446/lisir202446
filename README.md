@@ -4,7 +4,7 @@
 
 I turn ambiguous workflows into products that can be used, inspected, and verified—not just feature lists or AI demos.
 
-My flagship work is [Keyloom](https://www.keyloom.top), a live growth, marketing, and sales intelligence platform that I took from product positioning to a complete developer journey and **3,000+ cumulative users**. It packages fragmented data, search, and API capabilities into hosted services that people and agents can discover, try, invoke, measure, and operate through one product.
+My flagship work is [Keyloom](https://www.keyloom.top), an AI-powered cross-border B2B lead generation platform for China-based companies expanding overseas. I took it from product positioning to a live product with **3,000+ cumulative users**, helping export, sales, growth, and marketing teams move from a target-market hypothesis to verified companies, decision-makers, contact paths, and prioritized opportunities.
 
 My wider portfolio spans a privacy-first Chrome product, an enterprise AI coding workspace, an OpenCode-based maker workbench, a global short-drama MVP, and a safety layer for browser agents. Across them I own the product decision, interaction contract, agent-assisted execution, engineering evidence, and honest delivery boundary.
 
@@ -17,20 +17,22 @@ My wider portfolio spans a privacy-first Chrome product, an enterprise AI coding
 
 ## Six products, six product decisions
 
-### [Keyloom](https://www.keyloom.top) — flagship 0→1 intelligence platform
+### [Keyloom](https://www.keyloom.top) — flagship cross-border AI B2B acquisition product
 
-**A live intelligence and capability platform for growth, marketing, sales teams, and the agents that support them.** Keyloom turns fragmented search services, data providers, and APIs into hosted capabilities with one discovery, invocation, metering, and delivery model.
+**An AI lead-intelligence and customer-acquisition platform for Chinese exporters and cross-border B2B teams entering overseas markets.** Keyloom turns a sales team's target-market definition into verified, ranked, and actionable account and contact leads.
 
 [Live product](https://www.keyloom.top) · [Service catalog](https://www.keyloom.top/services) · [Documentation](https://www.keyloom.top/docs) · [Pricing](https://www.keyloom.top/pricing)
 
-- **Why it exists:** teams and agents should not have to manage a different key, request format, billing model, and result schema for every external data source. The real product problem is turning scattered capabilities into a dependable path from question to evidence-backed action.
-- **Product decision:** Keyloom is not another generic chat interface. It is a unified capability gateway with consistent authentication, service contracts, request IDs, synchronous invocation, asynchronous Jobs, structured results, usage visibility, and credit-based billing.
-- **End-to-end journey:** users move from understanding a capability in the service catalog, to testing it in the Playground, creating an API key, invoking it in a workflow, monitoring Usage and Jobs, and following the same contract into production.
-- **Capability portfolio:** I organized nine service families around real GTM tasks, including lead discovery and B2B contact verification, market and demand intelligence, company and supplier due diligence, brand and compliance risk, creator screening, product verification, competitive intelligence, SEO/GEO opportunities, and financial-event signals.
-- **What I owned:** product positioning, user-problem framing, roadmap and prioritization; the service taxonomy; Console, Playground, API Key, Usage, Jobs, billing, and documentation journeys; and reusable agent workflows that define inputs, source combinations, tool orchestration, human review, and structured output.
-- **Data productization:** the platform turns multi-source retrieval into cleaning, matching, deduplication, entity linking, classification, confidence and evidence fields, so an agent, salesperson, or enterprise system can use the result instead of manually reconciling tabs and spreadsheets.
-- **Commercial outcome:** independently driven from 0→1 to a live product with **3,000+ cumulative users**, proving not only implementation ability but also product judgment, developer experience, growth, and operating ownership.
-- **Current boundary:** Keyloom is a live commercial product, but its production source and provider integrations are private. The public evidence is the working product, service catalog, documentation, pricing, and complete user journey—not a claim that its production repository is open source.
+- **Primary customer:** China-based exporters, foreign-trade companies, and cross-border B2B teams whose sales, growth, or marketing staff need to find and qualify overseas buyers without stitching together multiple databases and spreadsheets.
+- **Core job to be done:** define the target market, product, region, company profile, and buyer role; discover matching overseas accounts; identify decision-makers; enrich and verify contact paths; surface commercial signals; and produce a structured lead list ready for human review and outreach.
+- **Product insight:** the bottleneck is not access to more company records. It is turning fragmented, stale, and weakly sourced data into a repeatable answer to three sales questions: **Who should we pursue? Why now? How can we reach the right person?**
+- **Product decision:** Keyloom is neither a generic AI chat tool nor a raw lead database. AI coordinates multi-source research, entity matching, verification, evidence collection, and ranking, while the salesperson retains control over qualification and outreach.
+- **Acquisition workflow:** `Define ICP → Discover overseas accounts → Match and deduplicate entities → Identify decision-makers → Enrich and verify contacts → Rank with business signals and evidence → Review and activate leads`.
+- **Actionable output:** each result is designed to carry company and contact context, match rationale, source evidence, confidence or risk signals, and a next-step angle—not just an unqualified email list.
+- **What I owned:** ICP and product positioning; overseas lead-generation journey; roadmap and service prioritization; input and output contracts; account, contact, and signal workflows; Console, Playground, API Key, Usage, Jobs, billing, and documentation; and the operating boundary between AI automation and human sales judgment.
+- **Supporting platform:** a unified capability gateway connects search, public-web intelligence, company and contact data, and specialist APIs behind consistent authentication, synchronous invocation, asynchronous Jobs, structured results, usage metering, and credit-based billing. These are infrastructure for acquisition outcomes, not the headline product.
+- **Commercial outcome:** independently driven from 0→1 to a live product with **3,000+ cumulative users**, demonstrating product judgment, developer experience, commercialization, growth, and operational ownership.
+- **Current boundary:** signals indicate relevance and timing; they do not guarantee purchase intent. Keyloom supports evidence-led qualification rather than automated spam or black-box sales decisions. Its production source and provider integrations are private, so the public evidence is the live product and user journey—not an open-source claim.
 
 ### [Focus Receipt](https://github.com/lisir202446/focus-receipt) — flagship shipped product
 
@@ -76,10 +78,10 @@ A privacy-aware workflow recorder and deterministic playback core for AI-driven 
 
 | What a strong team needs | Evidence in my work |
 | --- | --- |
-| **Product judgment** | I state the user problem, the bet, non-goals, and delivery boundary before features. Keyloom's unified capability model, Focus Receipt's permission model, and Dramalio's provider-pending scope are concrete examples. |
-| **Agent-native execution** | Keyloom turns external data and tools into typed, reusable service contracts; across the portfolio, product specs become executable checks and CI, UX probes, and deployment checks verify the result. |
+| **Product judgment** | I start with the customer's decision, not a feature catalog. Keyloom is organized around “who to pursue, why now, and how to reach them”; Focus Receipt's permission model and Dramalio's provider-pending scope apply the same discipline. |
+| **Agent-native execution** | In Keyloom, AI coordinates research, matching, verification, evidence, and ranking inside explicit contracts while people retain qualification and outreach decisions. Across the portfolio, executable checks verify the result. |
 | **Self-directed ownership** | I cover discovery, positioning, interaction, implementation, testing, release, security, growth, and operations instead of handing work across layers. |
-| **Commercial ownership** | I took Keyloom from 0→1 to a live developer product with 3,000+ cumulative users, connecting product architecture to onboarding, usage, billing, and repeatable GTM workflows. |
+| **Commercial ownership** | I took Keyloom from 0→1 to a live cross-border B2B acquisition product with 3,000+ cumulative users, connecting product architecture to onboarding, usage, billing, and repeatable lead-generation workflows. |
 | **Long-term and cultural fit** | I document limits and upstream ownership openly. Zingpop and the AI workspace separate inherited work from my contribution instead of obscuring it. |
 | **Global view and high standards** | Privacy, reproducibility, localization, isolation, secret handling, and CI are treated as product quality—not cleanup work. |
 
@@ -100,12 +102,16 @@ I am especially interested in AI products where the difficult work is not “add
 
 我是李刚，AI 产品经理与 Agent-native 产品实践者。我擅长把模糊需求拆成可验证的产品判断、交互契约和交付证据，并使用 AI Agent 协同完成从 0 到 1 的产品、工程、测试与上线准备。
 
-**[Keyloom](https://www.keyloom.top) 是我最重要的代表项目。**我独立推进其从 0 到 1，完成产品定位、九类服务目录、Console、Playground、API Key、Usage、Jobs、计费与开发文档等完整开发者链路，并将人物与企业研究、B2B 情报、商品核验、品牌保护、创作者尽调、SEO/GEO 等复杂数据任务产品化为 Agent 可调用、可计量、可复用的托管服务，累计用户 **3,000+**。
+**[Keyloom](https://www.keyloom.top) 是我最重要的代表项目。**它是一款面向中国出海企业、外贸公司和跨境 B2B 团队的 AI 海外线索与获客平台，帮助销售、增长与市场人员完成“定义目标客户—发现海外企业—匹配关键决策人—补全并验证联系方式—识别商业信号—生成可触达线索”的完整链路。
+
+我独立推进 Keyloom 从 0 到 1，负责 ICP 与产品定位、海外获客流程、服务优先级、输入输出契约、企业与联系人数据工作流，以及 Console、Playground、API Key、Usage、Jobs、计费和开发文档。产品通过 AI 编排多源检索、实体匹配、数据清洗、去重、联系方式验证、证据归因和线索排序，把过去依赖多个数据库、搜索引擎和表格的人工研究过程，转化为可复用、可计量、可由人工复核的获客工作流，累计用户 **3,000+**。
+
+Keyloom 的关键产品判断是：海外 B2B 获客缺少的不是更多名单，而是回答三个问题的可靠证据——**应该联系谁、为什么是现在、怎样找到正确的人。**因此产品不把不透明的“意向分”包装成购买承诺，也不自动进行垃圾群发；AI 负责研究、匹配、验证和排序，销售人员保留最终筛选与触达决策。
 
 这里的六个代表产品分别体现了：商业化数据与工具平台、隐私与产品取舍、企业 AI 平台设计、开源项目二次产品化、全球化内容产品 MVP，以及浏览器 Agent 的安全执行边界。每个案例都明确写出“为什么做、我负责什么、如何运行、怎样验证、当前边界是什么”，方便面试官从任意入口检查我的真实能力。
 
 ## Contact
 
 - GitHub: [@lisir202446](https://github.com/lisir202446)
-- Flagship live product: [Keyloom — Growth, Marketing & Sales Intelligence](https://www.keyloom.top)
+- Flagship live product: [Keyloom — AI Cross-border B2B Lead Generation](https://www.keyloom.top)
 - Shipped Chrome product: [Focus Receipt on the Chrome Web Store](https://chromewebstore.google.com/detail/focus-receipt/kjhhfacjkkdnnaaobifhmaanjfpjhdim)
